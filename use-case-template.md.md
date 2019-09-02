@@ -12,13 +12,20 @@ _For example, refer to this [article](https://github.com/miztiik/aws-real-time-u
 
 ## Next Steps*
 
-1. What actions will you take to ?
-1. What order will you take those actions?
+1. What actions will you take ?
+1. What order will you perform those actions?
 1. What controls will you put in place to prevent such events?
 
+### Metadata*
+
+**Level**: 100
+_The complexity of the problem ranging from 100 to 400, 100 being the lowest._
+
 ##### References
-1. [Automatically Archive Items with TTL](https://aws.amazon.com/blogs/database/automatically-archive-items-to-s3-using-dynamodb-time-to-live-with-aws-lambda-and-amazon-kinesis-firehose/)
+1. [Add your citations & reference URLs here](https://www.youtube.com/c/ValaxyTechnologies)
 
 ### Contact Us*
 
 You can reach out to us to get more details through [here](https://www.youtube.com/c/ValaxyTechnologies/about).
+
+**P.S**: All sections having Asterisk(*) are mandatory
